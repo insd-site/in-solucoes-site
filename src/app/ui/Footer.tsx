@@ -27,6 +27,7 @@ export default function Footer() {
           <div className="font-semibold">Atalhos</div>
           <a className="text-white/70 hover:text-white" href="/produtos/incontrol">InControl</a>
           <a className="text-white/70 hover:text-white" href="/produtos/remote-order">Remote Order</a>
+          <a className="text-white/70 hover:text-white" href="/privacidade.html">Política de Privacidade</a>
           <div className="text-white/40">© {new Date().getFullYear()} {BRAND.companyName}</div>
         </div>
       </div>
