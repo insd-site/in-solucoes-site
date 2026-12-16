@@ -2,7 +2,7 @@ import Section from "../../app/ui/Section";
 import Card from "../../app/ui/Card";
 import Button from "../../app/ui/Button";
 import Badge from "../../app/ui/Badge";
-import { PRICING, LINKS } from "../../app/config";
+import { PRICING, LINKS, INCONTROL_RELEASE } from "../../app/config";
 import { ShieldCheck, Timer, LayoutGrid, ListChecks, Lock, Download } from "lucide-react";
 
 const MODULES = [
@@ -33,11 +33,12 @@ export default function InControl() {
         </p>
         <div className="mt-6 flex flex-wrap gap-3">
           <Button href={LINKS.whatsapp} size="lg">Solicitar demo</Button>
-          <Button href={LINKS.incontrolInstaller} variant="secondary" size="lg">
-            <Download className="mr-2" size={16} /> Baixar instalador
+          <Button href={LINKS.incontrolInstaller} target="_self" variant="secondary" size="lg">
+            <Download className="mr-2" size={16} /> Baixar InControl {INCONTROL_RELEASE.version}
           </Button>
           <Button to="/contato" variant="ghost" size="lg">Quero proposta</Button>
         </div>
+        <p className="mt-3 text-xs text-white/60">Windows · Instalador oficial · Download direto</p>
       </div>
 
       <Section
@@ -138,10 +139,10 @@ export default function InControl() {
               <div className="mt-6 flex flex-wrap gap-2">
                 <Button to="/contato">{p.cta}</Button>
                 <Button href={LINKS.whatsapp} variant="secondary">WhatsApp</Button>
-                <Button href={LINKS.incontrolInstaller} variant="ghost">Baixar</Button>
+                <Button href={LINKS.incontrolInstaller} target="_self" variant="ghost">Baixar</Button>
               </div>
               <div className="mt-3 text-xs text-white/40">
-                *Download via link externo (instalador).
+                *Download direto do instalador oficial para Windows.
               </div>
             </Card>
           ))}
