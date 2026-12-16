@@ -4,6 +4,7 @@ import { cn } from "./cn";
 type Props = {
   to?: string;
   href?: string;
+  target?: "_blank" | "_self";
   variant?: "primary" | "secondary" | "ghost";
   size?: "sm" | "md" | "lg";
   children: React.ReactNode;
@@ -13,6 +14,7 @@ type Props = {
 export default function Button({
   to,
   href,
+  target = "_blank",
   variant = "primary",
   size = "md",
   children,
@@ -38,6 +40,6 @@ export default function Button({
   const cls = cn(base, sizes[size], variants[variant], className);
 
   if (to) return <Link to={to} className={cls}>{children}</Link>;
-  if (href) return <a href={href} target="_blank" rel="noreferrer" className={cls}>{children}</a>;
+  if (href) return <a href={href} target={target} rel="noreferrer" className={cls}>{children}</a>;
   return <button className={cls}>{children}</button>;
 }

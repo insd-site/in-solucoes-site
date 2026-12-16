@@ -1,7 +1,7 @@
 export const BRAND = {
   companyName: "IN Soluções Digitais",
   domain: "insolucoesdigitais.com.br",
-  email: "contato@insolucoesdigitais.com.br",
+  email: "",
   whatsappNumber: "5573999523614",
   instagram: "https://www.instagram.com/in_solucoes_digitais/",
   founderName: "Ivan",
@@ -9,8 +9,11 @@ export const BRAND = {
 
 export const LINKS = {
   whatsapp: `https://wa.me/${BRAND.whatsappNumber}`,
-  incontrolInstaller:
-    "https://www.mediafire.com/file/25059njq6ozofw1/InControl_1.7_Installer.exe/file",
+  incontrolInstaller: "https://github.com/insd-site/incontrol-downloads/releases/latest/download/InControl_Installer.exe",
+};
+
+export const INCONTROL_RELEASE = {
+  version: "1.7.1",
 };
 
 export const NAV = [
@@ -25,32 +28,17 @@ export const SERVICES = [
   {
     title: "Automações & Integrações",
     desc: "Automatize processos e conecte sistemas. Menos retrabalho, mais consistência e rastreabilidade.",
-    bullets: [
-      "Integrações e APIs",
-      "Rotinas automatizadas",
-      "Auditoria e logs",
-      "Dados organizados",
-    ],
+    bullets: ["Integrações e APIs", "Rotinas automatizadas", "Auditoria e logs", "Dados organizados"],
   },
   {
     title: "Apps & Sistemas Web",
     desc: "Sistemas sob medida com arquitetura modular, segurança e experiência premium.",
-    bullets: [
-      "Painéis e dashboards",
-      "Multiusuário / multigrupo",
-      "Permissões e papéis",
-      "Deploy e suporte",
-    ],
+    bullets: ["Painéis e dashboards", "Multiusuário / multigrupo", "Permissões e papéis", "Deploy e suporte"],
   },
   {
     title: "Sites de Alta Conversão",
     desc: "Presença profissional com design clean, performance e copy para transformar visitas em conversa.",
-    bullets: [
-      "Institucional premium",
-      "Landing pages",
-      "SEO básico",
-      "Formulário/WhatsApp",
-    ],
+    bullets: ["Institucional premium", "Landing pages", "SEO básico", "Formulário/WhatsApp"],
   },
 ];
 
@@ -104,24 +92,14 @@ export const PRICING = {
         name: "Padrão",
         price: "Mensalidade",
         desc: "Base completa pronta para operação.",
-        bullets: [
-          "Acesso por grupo",
-          "Módulos essenciais",
-          "Logs/alertas",
-          "Suporte",
-        ],
+        bullets: ["Acesso por grupo", "Módulos essenciais", "Logs/alertas", "Suporte"],
         cta: "Quero o padrão",
       },
       {
         name: "Personalizado",
         price: "Setup + Mensalidade",
         desc: "Versão própria, fluxo e módulos sob medida.",
-        bullets: [
-          "Customização de módulos",
-          "Integrações",
-          "Regras específicas",
-          "Roadmap evolutivo",
-        ],
+        bullets: ["Customização de módulos", "Integrações", "Regras específicas", "Roadmap evolutivo"],
         cta: "Quero personalizar",
       },
     ],
