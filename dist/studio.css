@@ -1,0 +1,87 @@
+[hidden]{display:none!important}
+html{overflow-x:clip}
+body{overflow-wrap:break-word}
+.wrap>*{min-width:0}
+button,input,textarea,select{max-width:100%}
+.selector,.cross>div:last-child{border-top:1px solid #383740}
+.selector small{display:block;padding:20px 0;color:var(--lilac)}
+.selector button,.cross a{display:flex;width:100%;align-items:center;justify-content:space-between;border-bottom:1px solid #383740;text-align:left;padding:22px 0;font-size:clamp(17px,1.7vw,25px);letter-spacing:-.035em}
+.selector button:after{content:'↘';color:var(--lilac)}
+.selector button:hover,.cross a:hover{padding-left:10px;color:var(--lilac)}
+.cross{display:grid;grid-template-columns:1fr 1fr;gap:5%;padding-bottom:110px;align-items:center}
+.cross h2{font-size:clamp(34px,4vw,56px)}
+.founderPrint{margin:0 auto;width:min(100%,420px)}
+.founderPrint img,.page-portfolio .portrait{width:100%;height:auto;display:block;border-radius:4px}
+.founderPrint figcaption{margin-top:13px;color:#bbb6c5}
+.projects .tag{margin-bottom:32px}
+.projects a{padding-block:40px}
+.projects small{max-width:46ch;line-height:1.45}
+.page-portfolio .lead,.page-empresa .lead{grid-template-columns:50% 43%}
+.page-portfolio .portrait{max-width:465px}
+.page-produtos .catalog h1{max-width:none}
+.page-empresa .lead p,.page-portfolio .lead p{max-width:36ch}
+.ticket{border:1px solid #474a66;background:linear-gradient(120deg,#202739,#10141e);border-radius:18px;max-width:590px;width:100%;justify-self:end}
+.receipt{padding:6%}
+.receipt small{color:#b3aaff;letter-spacing:.12em;font-weight:bold}
+.receipt h3{font-size:clamp(28px,3vw,40px);margin:11px 0 25px}
+.receipt div{display:flex;justify-content:space-between;padding:15px 0;border-top:1px solid #ffffff24;gap:8px;flex-wrap:wrap;color:#cccbd6}
+.receipt b{color:#94eaca}
+.receipt p{font-size:16px;margin:16px 0 24px}
+.receipt .btn{border-radius:10px;width:100%;background:#635bd5;color:white}
+.install{display:inline-block;margin-top:26px;color:#c3a5ff}
+#consent{position:fixed;bottom:max(12px,env(safe-area-inset-bottom));left:12px;z-index:99;padding:18px;width:min(410px,100% - 24px);background:#171620;color:#fff;border:1px solid #434050;box-shadow:0 14px 48px #0006;border-radius:16px;max-height:75dvh;overflow:auto}
+#consent p{color:#d1cfda;font-size:14px;margin:6px 0 14px}
+#consent a{text-decoration:underline}
+#consent div{display:flex;gap:8px}
+#consent button{flex:1;font-size:14px;min-height:44px;border-radius:9px;background:#373344;color:white}
+#consent button:hover{background:#544773}
+#cookies{min-height:44px}
+@media(max-width:940px){
+ .page-portfolio .lead,.page-empresa .lead,.cross{grid-template-columns:100%;gap:28px}
+ .page-portfolio .portrait,.founderPrint{width:100%;max-width:380px;justify-self:start;margin:0}
+ .page-portfolio .portrait{grid-row:auto}
+ .ticket{max-width:none}
+ .cross{padding-bottom:68px}
+}
+@media(max-width:550px){
+ .wrap{width:90%}
+ .projects a{padding-block:24px}
+ .projects a span{min-width:0}
+ .projects img{width:42px}
+ .projects small{font-size:14px}
+ .pitch h1{white-space:normal}
+ .receipt div{font-size:14px}
+ .contact h2{font-size:clamp(32px,9vw,46px)}
+ .actions{gap:16px}
+ .page-incontrol .actions{column-gap:15px}
+ .foot{gap:17px}
+ .foot a{min-height:36px}
+ .lead form input,.lead form select,.lead form textarea{font-size:16px}
+ .selector button{min-height:60px}
+ .page-produtos .catalog h1{font-size:11vw}
+}
+@media(prefers-reduced-motion:no-preference){
+ @supports(animation-timeline:view()){
+ html:not(.still) :is(.scenes article,.projects a,.selector button,.paper details,.dark details,.cross>div,.founderPrint,.about .halo,.contact h2,.showcase a,.band h2){animation:rise7 linear both;animation-timeline:view();animation-range:entry 0% entry 75%}
+ html:not(.still) .band .tag:before{animation:mark7 linear both;animation-timeline:view();animation-range:entry 0% cover 38%}
+ html:not(.still) body:before{content:'';position:fixed;top:0;left:0;right:0;height:3px;background:#bc9aff;z-index:101;transform-origin:left;animation:track7 linear both;animation-timeline:scroll(root);pointer-events:none}
+ html:not(.still) .hero .kinetic{animation:drift7 linear both;animation-timeline:view();animation-range:exit 0% exit 100%}
+ }}
+@keyframes rise7{from{opacity:.14;translate:0 32px;clip-path:inset(0 0 12%)}to{opacity:1;translate:0;clip-path:inset(-30%)}}
+@keyframes mark7{from{translate:-24px;opacity:.25}to{translate:0;opacity:1}}
+@keyframes track7{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes drift7{from{translate:0;scale:1}to{translate:0 14%;scale:.86}}
+@media(max-width:600px){#consent{padding:12px}#consent p{line-height:1.32;margin:4px 0 10px}#consent strong{font-size:14px}#consent button{font-size:13px}}
+@media(prefers-reduced-motion:no-preference) and (min-width:960px){
+ .page-servicos .paper .split>div:first-child,.page-empresa .paper .split>div:first-child,.faq .split>div:first-child{position:sticky;top:12vh;align-self:start}
+}
+@supports(animation-timeline:view()){
+ @media(prefers-reduced-motion:no-preference){
+  html:not(.still) .page-portfolio .portrait{animation:photo7 linear both;animation-timeline:view();animation-range:exit 0% exit 90%}
+  html:not(.still) .about .founder{animation:zoom7 linear both;animation-timeline:view();animation-range:entry 0% cover 55%}
+  html:not(.still) .showcase .kinetic{animation:object7 linear both;animation-timeline:view();animation-range:cover 0% cover 100%}
+  @keyframes zoom7{from{scale:.74;opacity:.3}to{scale:1;opacity:1}}
+  @keyframes object7{from{translate:0 7%;rotate:-6deg}to{translate:0 -7%;rotate:6deg}}
+  @keyframes photo7{from{clip-path:inset(0);translate:0}to{clip-path:inset(12% 6%);translate:0 10%}}
+ }
+}

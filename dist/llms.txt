@@ -1,0 +1,16 @@
+# IN Soluções Digitais
+
+> Sites, sistemas web e automações desenvolvidos por Ivan. O InControl 2.0 e o Remote Order são produtos distintos. Os dados das demos são fictícios.
+
+## Páginas oficiais
+
+- [Início](https://www.insolucoesdigitais.com.br/) — A IN Soluções Digitais desenvolve sites, aplicativos web e integrações. Conheça o trabalho de Ivan e experimente os produtos.
+- [Serviços](https://www.insolucoesdigitais.com.br/servicos/) — Escolha entre sites, sistemas web, aplicativos e automações. Descreva a rotina que você quer melhorar e peça um orçamento.
+- [Produtos](https://www.insolucoesdigitais.com.br/produtos/) — Teste o painel para equipes de RP ou simule uma automação à distância. Veja qual produto atende à sua rotina.
+- [Portfólio](https://www.insolucoesdigitais.com.br/portfolio/) — Conheça Ivan e veja como o InControl e o Remote Order resolvem problemas de estoque, vendas e tarefas remotas.
+- [A IN](https://www.insolucoesdigitais.com.br/empresa/) — Veja como Ivan trabalha com você, da primeira conversa à publicação do site ou sistema e ao suporte.
+- [InControl 2.0](https://www.insolucoesdigitais.com.br/produtos/incontrol/) — Experimente o InControl 2.0 sem cadastro. Confirme vendas, confira os baús e acompanhe as movimentações do caixa e os registros do Discord.
+- [Remote Order](https://www.insolucoesdigitais.com.br/produtos/remote-order/) — Veja como iniciar uma rotina pelo celular e acompanhar a execução até o resultado com o Remote Order.
+- [Contato](https://www.insolucoesdigitais.com.br/contato/) — Conte o que precisa, revise sua mensagem e fale com a IN Soluções Digitais pelo WhatsApp sobre o seu projeto.
+- [Privacidade](https://www.insolucoesdigitais.com.br/privacidade.html) — Saiba quais dados são usados no site da IN, como alterar suas preferências de medição e como entrar em contato.
+- [Termos de Uso](https://www.insolucoesdigitais.com.br/termos.html) — Navegação, demonstrações e pedidos de orçamento.
